@@ -14,12 +14,6 @@ layout: center
 # 祢以救贖的大能 救拔我脫離墳墓
 # 盼望不至於失望 宣告祢永遠掌權 
 # 因祢我不再羞愧
-<br/>
-
-## Oh the weight of His glory, oh the wonder of His grace
-## The power of salvation that pulled me from the grave
-## This hope is not empty, and forever He will reign
-## He won’t be put to shame
 
 ---
 
@@ -29,13 +23,6 @@ layout: center
 # 如今在施恩座前 深知已完全得救 
 # 我永遠不羞愧
 
-<br/>
-
-## From the moment of rescue, I have never been the same
-## When His love took me captive, and my sin was washed away
-## Now I stand here forgiven and I know that I am saved
-## I won’t be put to shame
-
 ---
 
 #### [Chorus]
@@ -43,13 +30,6 @@ layout: center
 # 讚美奇妙創造之主 更多地來頌揚
 # 我的靈 與天堂在等候時歌唱 
 # 和天使天軍大聲呼喊 更多來讚美主
-
-<br/>
-
-## Oh my soul sing to the God of the ages
-## Sing to the Lord of creation. Sing His praise again
-## Oh my soul sing like the heavens are waiting
-## Roar like an army of angels. Sing His praise again
 
 <JumpToById target="SingHisPraiseAgainOhMySoul-Verse1">→ Verse 1</JumpToById>
 
@@ -63,9 +43,3 @@ layout: center
 # 從十架到墳墓 耶穌復活 祂掌權
 # 讚美祂 更多來讚美主
 
-<br/>
-
-## Remember how our God has never failed, never failed us
-## Remember that His name will make a way, He’ll make a way
-## From the cross to the grave, He is risen and He reigns
-## Praise the Lord and sing His praise again

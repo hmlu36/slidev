@@ -33,5 +33,5 @@ favicon: '/images/favicon.png'
  <WeekDate />
 
 ---
-src: ./pages/2026/20261211.md
+src: ./pages/2026/20261218.md
 ---
