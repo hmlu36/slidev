@@ -2,7 +2,8 @@
 layout: center
 ---
 
-# Sing His Praise Again (Oh my soul)
+# Sing His Praise Again 
+# (Oh my soul)
 # 更多讚美祂
 
 ---
