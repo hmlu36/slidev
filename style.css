@@ -141,3 +141,28 @@ th {
   background-size: 140px 140px, 90px 90px, 60px 60px;
   background-position: 0 0, 30px 45px, 70px 20px;
 }
+
+/* ===== 和弦標記 ===== */
+
+/* 為了讓這個置換不要干擾排版，只針對 .chord-pair 做綁定 */
+.chord-pair {
+  position: relative;
+  display: inline-block; /* 綁定和弦與字 */
+}
+
+/* 浮動在字首正上方，或者在空格上方 */
+.chord {
+  position: absolute;
+  top: -4em; /* 往上推大約一個巨型字體的高度 */
+  left: 1.3em;
+  width: 1em; /* 給和弦一個基礎寬度 */
+  display: flex;
+  justify-content: center; /* 讓和弦置中於這個點 */
+  transform: translateX(-50%); /* 往回拉一半，確保以字元的起始點為中心 */
+  color: #ff9800 !important;
+  font-family: 'Cascadia Mono', 'Consolas', 'Courier New', monospace;
+  font-size: 0.34em; /* 相對於 h1 的比例 */
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
